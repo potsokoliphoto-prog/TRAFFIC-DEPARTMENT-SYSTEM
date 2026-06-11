@@ -6,6 +6,7 @@ class TrafficDeptApp:
         self.root = root
         root.title("Lesotho Traffic Department System")
         root.geometry("650x520")
+        root.resizable(False,False)
         root.configure(bg="#009543")
 
         top = tk.Label(root, text="Lesotho Department of Traffic & Transport",
@@ -21,7 +22,7 @@ class TrafficDeptApp:
         self.renewal_tab()
 
     def vehicle_tab(self):
-        tab = tk.Frame(self.tabs, bg="#FFFFFF")
+        tab = tk.Frame(self.tabs, bg="#00209F")
         self.tabs.add(tab, text="Vehicle Registration")
 
         tk.Label(tab, text="Vehicle Registration",
